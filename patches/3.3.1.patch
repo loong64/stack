@@ -1,0 +1,11 @@
+--- cabal.config.orig	2026-12-11 20:57:28.918402920 +0800
++++ cabal.config	2026-12-11 20:57:28.919511949 +0800
+@@ -192,7 +192,7 @@
+   , these ==1.2.1
+   , time ==1.12.2
+   , time-compat ==1.9.7
+-  , tls ==2.1.1
++  , tls ==2.1.2
+   , transformers ==0.6.1.0
+   , transformers-base ==0.4.6
+   , transformers-compat ==0.7.2

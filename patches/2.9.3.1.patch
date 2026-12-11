@@ -1,0 +1,11 @@
+--- cabal.config.orig
++++ cabal.config
+@@ -81,7 +81,7 @@
+   , hackage-security ==0.6.2.3
+   , hashable ==1.4.2.0
+   , hi-file-parser ==0.1.4.0
+-  . hinotify ==0.4.1
++  , hinotify ==0.4.1
+   , hourglass ==0.2.12
+   , hpack ==0.35.2
+   , hpc ==0.6.1.0

@@ -1,0 +1,11 @@
+--- cabal.config.orig	2026-12-11 20:15:47.478802228 +0800
++++ cabal.config	2026-12-11 20:15:47.479878064 +0800
+@@ -64,7 +64,7 @@
+   , data-fix ==0.3.2
+   , deepseq ==1.4.8.1
+   , digest ==0.0.2.1
+-  , directory ==1.3.8.4
++  , directory ==1.3.8.5
+   , distributive ==0.6.2.1
+   , dlist ==1.0
+   , easy-file ==0.2.5
