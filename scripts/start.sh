@@ -18,11 +18,16 @@ if [[ ! -d "/tmp$PREFIX/bin" ]]; then
 fi
 
 if [[ "$MODE" == "install" ]]; then
+  # cabal < 3.10 cannot validate the current Hackage TUF root.json
+  if dpkg --compare-versions "$(cabal --numeric-version)" lt 3.10; then
+    (cabal user-config init >/dev/null 2>&1 || true)
+    sed -i "s|  -- secure: True|  secure: False|" ~/.cabal/config || true
+  fi
   cabal update
 
   if dpkg --compare-versions "$(cabal --numeric-version)" lt "$CABAL_VERSION_MIN"; then
     # Install Cabal
-    cabal install "cabal-install-$CABAL_VERSION_MIN"
+    cabal install --constraint 'tar<0.6' "cabal-install-$CABAL_VERSION_MIN"
     echo "Copying 'cabal' to '$(which cabal)'"
     cp -aL /root/.cabal/bin/cabal "$(which cabal)"
   fi
